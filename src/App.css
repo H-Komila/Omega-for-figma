@@ -1,0 +1,49 @@
+@import "tailwindcss";
+
+.container-omega{
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 10px;
+}
+
+.container{
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+
+
+:root {
+  --body-bg: #ffffff;          
+  --text-color: #252929;      
+  --nav-bg: #d0cfcfdc;
+  --menu-bg: #b3b0aef7;         
+  --accent-color: #2b2b38;   
+}
+
+
+.dark {
+  --body-bg: #2c2d2e;         
+  --text-color: #ffffff;     
+  --nav-bg: #2c2d2e;
+  --menu-bg: #2c2d2e;         
+  --accent-color: #ffffff;  
+}
+
+
+body {
+  background-color: var(--body-bg);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+  margin: 0;
+  padding: 0;
+}
+
+
+.nav-container { background-color: var(--nav-bg); }
+.nav-link { color: var(--accent-color); }
+.mobile-dynamic { background-color: var(--menu-bg); }
+.icon-style {
+  color: var(--text-color);
+}

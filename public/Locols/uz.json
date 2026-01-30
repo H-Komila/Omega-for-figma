@@ -1,0 +1,28 @@
+{
+    "nav": {
+    "link": "Demo",
+    "link1": "Sahifalar",
+    "link2": "Yordam"
+},
+"header": {
+    "title": "Biznesingiz uchun tezroq mijozlar jalb qiling.",
+    "text": "Omega yordamida o‘ziga xos landing sahifalarni yarating, ular boshqa har qanday vebsaytdan ko‘proq tashrif buyuruvchilarni konvertatsiya qiladi. Ko‘plab noyob bloklar bilan siz sahifani kod yozmasdan osonlik bilan yaratishingiz mumkin.",
+    "email": "Email manzili",
+    "btn": "Boshlash",
+    "page": "Konvertatsiya"
+},
+
+"article": {
+    "title": "Bir nechta layoutlar",
+    "title1": "To‘liq moslashuvchan",
+    "title2": "A’lo darajadagi yordam",
+    "text": "Ko‘plab noyob bloklar yordamida sahifani kod yozmasdan osonlik bilan yaratishingiz mumkin.",
+
+    "subtitle": "Mukammal landing sahifani tez yarating.",
+    "pages": "Omega yordamida boshqa har qanday vebsaytdan ko‘proq tashrif buyuruvchilarni konvertatsiya qiladigan maxsus landing sahifalar yarating. Ko‘plab noyob bloklar bilan sahifani kod yozmasdan osonlik bilan yaratishingiz mumkin.",
+    "btn": "Batafsil"
+}
+
+
+
+}

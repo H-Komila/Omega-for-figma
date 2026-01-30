@@ -1,0 +1,28 @@
+{
+    "nav":{
+        "link": "Demos",
+        "link1": "Pages",
+        "link2": "Support"
+    },
+
+    "header":{
+        "title": "Bring more leads for your business fast.",
+        "text": "Create custom landing pages with Omega that convert more visitors than any website. With lots of unique blocks, you can easily build a page without coding.",
+        "email": "Email address",
+        "btn": "Get Started",
+        "page": "Conversion"
+    },
+
+
+    "article":{
+        "title": "Multiple Layouts",
+        "title1": "Fully Responsive",
+        "title2": "Great Support",
+        "text": "With lots of unique blocks, you can easily build a page without coding.",
+
+        "subtitle": "Build a perfect landing page fast.",
+        "pages": "Create custom landing pages with Omega that converts more visitors than any website. With lots of unique blocks, you can easily build a page without coding.",
+        "btn": "Learn more"
+    }
+
+}
