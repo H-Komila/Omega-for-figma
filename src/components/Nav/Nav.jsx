@@ -45,7 +45,7 @@ const Nav = () => {
 
                     <div className='flex items-center gap-4'>
                         <div className="hidden sm:flex items-center gap-4">
-                            <select value={i18n.language} onChange={handleChangeLanguage} className='select bg-transparent border-none text-[18px] font-bold text-gray-500  cursor-pointer'>
+                            <select value={i18n.language} onChange={handleChangeLanguage} className='select bg-transparent border-none text-[18px] font-bold  cursor-pointer'>
                                 <option value="en">EN</option>
                                 <option value="ru">RU</option>
                                 <option value="uz">UZ</option>

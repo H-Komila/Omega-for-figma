@@ -35,11 +35,11 @@ const Header = () => {
                         transition={{ duration: 0.8, ease: "easeOut" }}
                         className="max-w-[550px] w-full z-10"
                     >
-                        <h1 className="text-[34px] sm:text-[40px] md:text-[60px] font-bold text-black/80 mb-5 leading-tight">
+                        <h1 className="text-[34px] sm:text-[40px] md:text-[56px] font-bold text-black/80 mb-5 leading-tight">
                             {t("header.title")}
                         </h1>
 
-                        <p className="text-[16px] sm:text-[18px] md:text-[21px] font-normal text-gray-600 mb-8">
+                        <p className="text-[16px] leading-relaxed sm:text-[18px] md:text-[21px] font-normal text-gray-600 mb-8">
                             {t("header.text")}
                         </p>
 

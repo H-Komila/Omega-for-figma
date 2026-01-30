@@ -23,6 +23,38 @@
         "subtitle": "Build a perfect landing page fast.",
         "pages": "Create custom landing pages with Omega that converts more visitors than any website. With lots of unique blocks, you can easily build a page without coding.",
         "btn": "Learn more"
+    },
+
+    "aside":{
+        "title": "50k+ users are using landing page.",
+        "text": "Create custom landing pages with Omega that convert more visitors than any website. With lots of unique blocks, you can easily build a page without coding.",
+        "btn": "Get Started"
+    },
+
+    "section":{
+        "title": "It’s everything you’ll ever need",
+        "text": "50+ Unique Design Blocks",
+        "text1": "Multiple Layouts",
+        "text2": "Mobile First Design",
+        "text3": "Fully Responsive",
+        "text4": "Bootstrap 4 Framework",
+        "text5": "Humanly Support",
+        "text6": "Lifetime Updates",
+        "text7": "Rich Documentation"
+    },
+
+    "save":{
+        "title": "Save tons of time on design & coding.",
+        "text": "Create custom landing pages with Omega that converts more visitors than any website. With lots of unique blocks, you can easily build a page without coding.",
+         "btn": "Get Started"
+    },
+
+
+    "slayder": {
+        "subtitle": "Customer reviews"
     }
+
+
+
 
 }

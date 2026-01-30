@@ -21,7 +21,22 @@
     "subtitle": "Mukammal landing sahifani tez yarating.",
     "pages": "Omega yordamida boshqa har qanday vebsaytdan ko‘proq tashrif buyuruvchilarni konvertatsiya qiladigan maxsus landing sahifalar yarating. Ko‘plab noyob bloklar bilan sahifani kod yozmasdan osonlik bilan yaratishingiz mumkin.",
     "btn": "Batafsil"
-}
+},
+
+
+    "aside": {
+        "title": "50k+ foydalanuvchilar landing page’dan foydalanmoqda.",
+        "text": "Omega bilan maxsus landing sahifalarni yarating va tashrif buyuruvchilarni ko‘proq konvertatsiya qiling. Ko‘plab noyob bloklar yordamida sahifani kodlashsiz osongina tuzishingiz mumkin.",
+        "btn": "Boshlash"
+    },
+
+    "save": {
+        "title": "Dizayn va kodlashda ko‘p vaqtni tejang.",
+        "text": "Omega bilan maxsus landing sahifalarni yarating va tashrif buyuruvchilarni har qanday saytga qaraganda ko‘proq konvertatsiya qiling. Ko‘plab noyob bloklar yordamida sahifani kodlashsiz osongina tuzishingiz mumkin.",
+        "btn": "Boshlash"
+    }
+
+
 
 
 
