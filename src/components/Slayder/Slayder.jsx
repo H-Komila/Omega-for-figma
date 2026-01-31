@@ -1,37 +1,30 @@
-import React from "react";
-import Slider from "react-slick";
-import { baseUrl } from "./config";
-import "slick-carousel/slick/slick.css"; 
-import "slick-carousel/slick/slick-theme.css";
+import React from 'react'
+import { useTranslation } from 'react-i18next'
 
-function Slayder() {
-  const settings = {
-    dots: true,
-    fade: true,
-    infinite: true,
-    speed: 500,
-    slidesToShow: 1,
-    slidesToScroll: 1,
-    waitForAnimate: false
-  };
+
+const Slayder = () => {
+
+    const {t} = useTranslation();
+
   return (
-    <div className="slider-container">
-      <Slider {...settings}>
+    <>
+    
         <div>
-          <img src={baseUrl + "/abstract01.jpg"} />
+            <div className='container'>
+                <div>
+                    <h1>{t("slayder.subtitle")}</h1>
+                    <p>{t("slayder.page")}</p>
+                    <ul>
+                        <li>
+                             
+                        </li>
+                    </ul>
+                </div>
+            </div>
         </div>
-        <div>
-          <img src={baseUrl + "/abstract02.jpg"} />
-        </div>
-        <div>
-          <img src={baseUrl + "/abstract03.jpg"} />
-        </div>
-        <div>
-          <img src={baseUrl + "/abstract04.jpg"} />
-        </div>
-      </Slider>
-    </div>
-  );
+    
+    </>
+  )
 }
 
-export default Slayder;
+export default Slayder

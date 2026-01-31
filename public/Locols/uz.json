@@ -30,10 +30,32 @@
         "btn": "Boshlash"
     },
 
+    "section": {
+        "title": "Sizga kerak bo‘ladigan barcha narsalar shu yerda",
+        "text": "50+ ta noyob dizayn bloklari",
+        "text1": "Bir nechta layout variantlari",
+        "text2": "Mobile First dizayn",
+        "text3": "To‘liq moslashuvchan (responsive)",
+        "text4": "Bootstrap 4 framework",
+        "text5": "Insoniy va tezkor yordam",
+        "text6": "Umrbod yangilanishlar",
+        "text7": "Batafsil hujjatlashtirish"
+    },
+
     "save": {
         "title": "Dizayn va kodlashda ko‘p vaqtni tejang.",
         "text": "Omega bilan maxsus landing sahifalarni yarating va tashrif buyuruvchilarni har qanday saytga qaraganda ko‘proq konvertatsiya qiling. Ko‘plab noyob bloklar yordamida sahifani kodlashsiz osongina tuzishingiz mumkin.",
         "btn": "Boshlash"
+    },
+
+      "slayder": {
+        "subtitle": "Mijozlar fikrlari",
+        "page": "Omega yordamida maxsus landing sahifalar yarating va har qanday saytga qaraganda ko‘proq tashrif buyuruvchilarni jalb qiling.",
+        "title": "OMG! Omega’dan foydalangach, butunlay yangi landing sahifaga ega bo‘ldim. Uni tahrirlash va joylash juda oson bo‘ldi.",
+        "text": "Jonathan Taylor",
+        "text1": "Creativex kompaniyasida CEO",
+        "text2": "Marie Stanley",
+        "text3": "Raqamli marketolog, yozuvchi"
     }
 
 
