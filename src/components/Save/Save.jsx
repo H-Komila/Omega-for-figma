@@ -8,7 +8,7 @@ const Save = () => {
   const { t } = useTranslation();
 
   return (
-    <section className='py-16 lg:py-24 overflow-hidden relative '>
+    <section id="save" className='py-16 lg:py-24 overflow-hidden relative '>
       <div className='container mx-auto px-4 relative'>
         
         {/* AYLANUVCHI FON (OVAL) */}

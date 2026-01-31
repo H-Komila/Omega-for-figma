@@ -39,7 +39,7 @@ const Section = () => {
     };
 
     return (
-        <section className="py-20 bg-gray-50/30">
+        <section id='article' className="py-20 bg-gray-50/30">
             <div className="container mx-auto px-4">
 
                 <motion.h1
@@ -57,7 +57,7 @@ const Section = () => {
                     initial="hidden"
                     whileInView="visible"
                     viewport={{ once: true }}
-                    className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-14"
+                    className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-14 "
                 >
                     {features.map((item) => (
                         <motion.div

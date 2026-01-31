@@ -58,8 +58,31 @@
         "text1": "CEO at Creativex",
         "text2": "Marie Stanley",
         "text3": "Digital Marketer, Writer"
-    }
+    },
 
+
+    "now":{
+        "subtitle": "Get started now",
+        "page": "Create custom landing pages with Omega that converts more visitors than any website. With lots of unique blocks, you can easily build a page without coding.",
+        "title": "Email address",
+        "text": "Get Started"
+    },
+
+    "footer": {
+        "title": "About",
+        "title1": "Learn",
+        "title2": "Stories",
+        "title3": "Contact us",
+        "text": "With lots of unique blocks, you can easily build a page without coding.",
+        "text1": "Our mission",
+        "text2": "Our story",
+        "text3": "Team Members",
+        "text4": "Tutorials",
+        "text5": "How  it works",
+        "text6": "F.A.Q",
+        "text7": "Blog",
+        "text8": "Tech stories"
+    }
 
 
 

@@ -3,7 +3,7 @@
 .container-omega{
   max-width: 1400px;
   margin: 0 auto;
-  padding: 20px;
+ 
 }
 
 .container{
@@ -17,9 +17,9 @@
 :root {
   --body-bg: #ffffff;          
   --text-color: #252929;      
-  --nav-bg: #d0cfcfdc;
+  --nav-bg: #6b6969dc;
   --menu-bg: #b3b0aef7;         
-  --accent-color: #2b2b38;   
+  --accent-color: #53536b;   
 }
 
 
@@ -29,6 +29,7 @@
   --nav-bg: #2c2d2e;
   --menu-bg: #2c2d2e;         
   --accent-color: #ffffff;  
+ 
 }
 
 
@@ -46,4 +47,30 @@ body {
 .mobile-dynamic { background-color: var(--menu-bg); }
 .icon-style {
   color: var(--text-color);
+}
+
+
+.nav-container {
+    background-color: var(--nav-bg);
+    border-bottom: 1px solid rgba(128, 128, 128, 0.1);
+}
+
+.nav-link {
+    color: var(--accent-color);
+}
+
+
+.mobile-dynamic {
+    background-color: var(--menu-bg);
+    color: var(--text-color);
+}
+
+
+.dark select option {
+    background-color: #2c2d2e;
+    color: white;
+}
+
+html {
+  scroll-behavior: smooth;
 }

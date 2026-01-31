@@ -7,6 +7,8 @@ import Aside from './components/Aside/Aside'
 import Section from './components/Section/Section'
 import Save from './components/Save/Save'
 import Slayder from './components/Slayder/Slayder'
+import Now from './components/Now/Now'
+import Footer from './components/Footer/Footer'
 
 const App = () => {
   return (
@@ -19,6 +21,8 @@ const App = () => {
          <Section/>
          <Save/>
          <Slayder/>
+         <Now/>
+         <Footer/>
     
     </>
   )
